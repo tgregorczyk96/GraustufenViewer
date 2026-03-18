@@ -1,0 +1,9 @@
+C:\Projekte\GraustufenViewer\GraustufenViewer\bin\Debug\GraustufenViewer.exe
+C:\Projekte\GraustufenViewer\GraustufenViewer\bin\Debug\GraustufenViewer.pdb
+C:\Projekte\GraustufenViewer\GraustufenViewer\bin\Debug\GraustufenViewer.xml
+C:\Projekte\GraustufenViewer\GraustufenViewer\obj\x86\Debug\GraustufenViewer.Resources.resources
+C:\Projekte\GraustufenViewer\GraustufenViewer\obj\x86\Debug\GraustufenViewer.vbproj.GenerateResource.Cache
+C:\Projekte\GraustufenViewer\GraustufenViewer\obj\x86\Debug\GraustufenViewer.exe
+C:\Projekte\GraustufenViewer\GraustufenViewer\obj\x86\Debug\GraustufenViewer.xml
+C:\Projekte\GraustufenViewer\GraustufenViewer\obj\x86\Debug\GraustufenViewer.pdb
+C:\Projekte\GraustufenViewer\GraustufenViewer\obj\x86\Debug\GraustufenViewer.frmMain.resources
